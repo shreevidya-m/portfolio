@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shreevidya M | Data Engineer Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-bg { background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%); }
+        .card-hover:hover { transform: translateY(-5px); transition: all 0.3s ease; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-slate-200">
+        <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+            <a href="#" class="text-xl font-bold text-slate-800">Shreevidya<span class="text-blue-600">.M</span></a>
+            <div class="hidden md:flex space-x-8">
+                <a href="#about" class="text-sm font-medium text-slate-600 hover:text-blue-600 transition">About</a>
+                <a href="#experience" class="text-sm font-medium text-slate-600 hover:text-blue-600 transition">Experience</a>
+                <a href="#skills" class="text-sm font-medium text-slate-600 hover:text-blue-600 transition">Skills</a>
+                <a href="#projects" class="text-sm font-medium text-slate-600 hover:text-blue-600 transition">Projects</a>
+                <a href="#contact" class="px-4 py-2 rounded-lg bg-blue-600 text-white text-sm font-medium hover:bg-blue-700 transition">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="pt-32 pb-20 gradient-bg text-white relative overflow-hidden">
+        <div class="max-w-6xl mx-auto px-4 relative z-10">
+            <div class="max-w-3xl">
+                <h1 class="text-5xl md:text-7xl font-bold leading-tight mb-6">
+                    Building Scalable <span class="text-blue-400">Data Pipelines</span> & Intelligent Systems
+                </h1>
+                <p class="text-lg md:text-xl text-slate-300 mb-8 leading-relaxed">
+                    I am a GCP Data Engineer specializing in developing reliable data systems and automating complex workflows.
+                    Improving operational efficiency by 70% through engineering discipline and AI-driven automation.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#experience" class="px-6 py-3 rounded-lg bg-blue-600 text-white font-semibold hover:bg-blue-700 transition shadow-lg shadow-blue-900/20">View Experience</a>
+                    <a href="#contact" class="px-6 py-3 rounded-lg bg-slate-700 text-white font-semibold hover:bg-slate-600 transition">Get In Touch</a>
+                </div>
+            </div>
+        </div>
+        <!-- Decorative elements -->
+        <div class="absolute top-0 right-0 w-1/3 h-full bg-blue-500/10 blur-3xl rounded-full -mr-20 -mt-20"></div>
+        <div class="absolute bottom-0 left-0 w-1/4 h-full bg-indigo-500/10 blur-3xl rounded-full -ml-20 -mb-20"></div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl font-bold mb-6 text-slate-800">About Me</h2>
+                    <p class="text-slate-600 leading-relaxed mb-6">
+                        With a strong foundation in Electronics and Communication Engineering and specialized expertise in Google Cloud Platform,
+                        I bridge the gap between hardware-level precision and cloud-scale data engineering.
+                    </p>
+                    <p class="text-slate-600 leading-relaxed mb-6">
+                        Currently at Cognizant, I architect end-to-end Airflow pipelines and AI-driven monitoring frameworks,
+                        ensuring high data integrity and zero unplanned SLA breaches. My approach combines a rigorous
+                        engineering mindset with a passion for automation and AI.
+                    </p>
+                    <div class="flex items-center space-x-4 text-slate-700 font-medium">
+                        <span class="flex items-center"><i class="fa-solid fa-graduation-cap mr-2 text-blue-600"></i> B.E. ECE, Anna University</span>
+                        <span class="flex items-center"><i class="fa-solid fa-award mr-2 text-blue-600"></i> Rank 1 Merit Award</span>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="p-6 rounded-2xl bg-slate-50 border border-slate-100 text-center">
+                        <div class="text-3xl font-bold text-blue-600 mb-1">2+</div>
+                        <div class="text-sm text-slate-500">Years Experience</div>
+                    </div>
+                    <div class="p-6 rounded-2xl bg-slate-50 border border-slate-100 text-center">
+                        <div class="text-3xl font-bold text-blue-600 mb-1">70%</div>
+                        <div class="text-sm text-slate-500">Efficiency Gain</div>
+                    </div>
+                    <div class="p-6 rounded-2xl bg-slate-50 border border-slate-100 text-center">
+                        <div class="text-3xl font-bold text-blue-600 mb-1">100%</div>
+                        <div class="text-sm text-slate-500">Data Integrity</div>
+                    </div>
+                    <div class="p-6 rounded-2xl bg-slate-50 border border-slate-100 text-center">
+                        <div class="text-3xl font-bold text-blue-600 mb-1">1</div>
+                        <div class="text-sm text-slate-500">Published Patent</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-20 bg-slate-50">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-16 text-slate-800">Professional Journey</h2>
+
+            <div class="space-y-12">
+                <!-- Experience 1 -->
+                <div class="relative pl-8 border-l-2 border-blue-600">
+                    <div class="absolute -left-2 top-0 w-4 h-4 rounded-full bg-blue-600 border-4 border-white"></div>
+                    <div class="flex flex-col md:flex-row md:justify-between mb-4">
+                        <h3 class="text-xl font-bold text-slate-800">GCP Data Engineer | Programmer Analyst</h3>
+                        <span class="text-slate-500 font-medium">Mar 2025 – Present</span>
+                    </div>
+                    <div class="text-blue-600 font-semibold mb-4">Cognizant Technology Solutions</div>
+                    <ul class="space-y-3 text-slate-600 list-disc list-inside leading-relaxed">
+                        <li>Orchestrated end-to-end <strong>Apache Airflow DAG pipelines</strong> on GCP for SAP ingestion and ADW analytics.</li>
+                        <li>Designed a <strong>Python monitoring framework</strong> with MS Teams notifications, reducing manual log inspection by 70%.</li>
+                        <li>Architected an autonomous <strong>Neuro-SAN and Gemini AI multi-agent system</strong> using Docker for SOP automation.</li>
+                        <li>Implemented BigQuery data quality validation and anomaly detection ensuring 100% production data integrity.</li>
+                        <li>Developed Power BI dashboards with advanced DAX models for global RFT metrics and variance trends.</li>
+                    </ul>
+                </div>
+
+                <!-- Experience 2 -->
+                <div class="relative pl-8 border-l-2 border-slate-300">
+                    <div class="absolute -left-2 top-0 w-4 h-4 rounded-full bg-slate-300 border-4 border-white"></div>
+                    <div class="flex flex-col md:flex-row md:justify-between mb-4">
+                        <h3 class="text-xl font-bold text-slate-800">SoC Verification Intern</h3>
+                        <span class="text-slate-500 font-medium">Jul 2024 – Dec 2024</span>
+                    </div>
+                    <div class="text-blue-600 font-semibold mb-4">Tessolve Semiconductor Pvt Ltd</div>
+                    <ul class="space-y-3 text-slate-600 list-disc list-inside leading-relaxed">
+                        <li>Implemented a modular <strong>32-bit MIPS processor</strong> in SystemVerilog including ALU and control units.</li>
+                        <li>Validated Verilog modules through simulation-driven debugging and waveform analysis.</li>
+                    </ul>
+                </div>
+
+                <!-- Experience 3 -->
+                <div class="relative pl-8 border-l-2 border-slate-300">
+                    <div class="absolute -left-2 top-0 w-4 h-4 rounded-full bg-slate-300 border-4 border-white"></div>
+                    <div class="flex flex-col md:flex-row md:justify-between mb-4">
+                        <h3 class="text-xl font-bold text-slate-800">Data Analytics Intern</h3>
+                        <span class="text-slate-500 font-medium">Jun 2022 – Dec 2022</span>
+                    </div>
+                    <div class="text-blue-600 font-semibold mb-4">Rajalakshmi Engineering College</div>
+                    <ul class="space-y-3 text-slate-600 list-disc list-inside leading-relaxed">
+                        <li>Built Amazon Shopping Analytics Dashboard in <strong>Power BI</strong> with optimized data models and DAX.</li>
+                        <li>Developed ML models for brain tumor detection (CNN) and solar power prediction (ANN) using TensorFlow and Keras.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-16 text-slate-800">Technical Arsenal</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Cloud & Data -->
+                <div class="p-8 rounded-2xl bg-slate-50 border border-slate-100 card-hover">
+                    <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-cloud text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-slate-800">Cloud & Big Data</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 rounded-full bg-blue-600 text-white text-xs font-medium">Google Cloud (GCP)</span>
+                        <span class="px-3 py-1 rounded-full bg-blue-100 text-blue-600 text-xs font-medium">BigQuery</span>
+                        <span class="px-3 py-1 rounded-full bg-blue-100 text-blue-600 text-xs font-medium">Airflow</span>
+                        <span class="px-3 py-1 rounded-full bg-blue-100 text-blue-600 text-xs font-medium">Cloud Functions</span>
+                        <span class="px-3 py-1 rounded-full bg-blue-100 text-blue-600 text-xs font-medium">Kafka</span>
+                        <span class="px-3 py-1 rounded-full bg-blue-100 text-blue-600 text-xs font-medium">SQL</span>
+                    </div>
+                </div>
+                <!-- Programming & AI -->
+                <div class="p-8 rounded-2xl bg-slate-50 border border-slate-100 card-hover">
+                    <div class="w-12 h-12 bg-indigo-100 text-indigo-600 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-code text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-slate-800">Development & AI</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 rounded-full bg-indigo-600 text-white text-xs font-medium">Python</span>
+                        <span class="px-3 py-1 rounded-full bg-indigo-100 text-indigo-600 text-xs font-medium">Go</span>
+                        <span class="px-3 py-1 rounded-full bg-indigo-100 text-indigo-600 text-xs font-medium">Docker</span>
+                        <span class="px-3 py-1 rounded-full bg-indigo-100 text-indigo-600 text-xs font-medium">AI/ML</span>
+                        <span class="px-3 py-1 rounded-full bg-indigo-100 text-indigo-600 text-xs font-medium">TensorFlow</span>
+                        <span class="px-3 py-1 rounded-full bg-indigo-100 text-indigo-600 text-xs font-medium">CI/CD</span>
+                    </div>
+                </div>
+                <!-- Analysis & Hardware -->
+                <div class="p-8 rounded-2xl bg-slate-50 border border-slate-100 card-hover">
+                    <div class="w-12 h-12 bg-emerald-100 text-emerald-600 rounded-lg flex items-center justify-center mb-6">
+                        <i class="fa-solid fa-chart-pie text-xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-slate-800">Analytics & VLSI</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 rounded-full bg-emerald-600 text-white text-xs font-medium">Power BI</span>
+                        <span class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-600 text-xs font-medium">Tableau</span>
+                        <span class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-600 text-xs font-medium">SystemVerilog</span>
+                        <span class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-600 text-xs font-medium">Verilog</span>
+                        <span class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-600 text-xs font-medium">MIPS Architecture</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects & Accolades -->
+    <section id="projects" class="py-20 bg-slate-50">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-16 text-slate-800">Key Highlights</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Project 1 -->
+                <div class="p-8 rounded-2xl bg-white border border-slate-200 card-hover shadow-sm">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center mr-4">
+                            <i class="fa-solid fa-lightbulb"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-800">Solar Tracking System</h3>
+                    </div>
+                    <p class="text-slate-600 mb-4 leading-relaxed">
+                        Developed a system to enhance photovoltaic energy efficiency. Awarded 2nd Runner-Up in EDII Tamil Nadu Hackathon and published as a <strong>Patent</strong> by the Indian Patent Office.
+                    </p>
+                    <div class="flex gap-2">
+                        <span class="text-[10px] uppercase tracking-wider font-bold px-2 py-1 rounded bg-slate-100 text-slate-500">Patent</span>
+                        <span class="text-[10px] uppercase tracking-wider font-bold px-2 py-1 rounded bg-slate-100 text-slate-500">Hardware</span>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="p-8 rounded-2xl bg-white border border-slate-200 card-hover shadow-sm">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 rounded-full bg-indigo-100 text-indigo-600 flex items-center justify-center mr-4">
+                            <i class="fa-solid fa-train"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-800">Preventive Rail Maintenance</h3>
+                    </div>
+                    <p class="text-slate-600 mb-4 leading-relaxed">
+                        Designed an automated system for rail maintenance accessible via web console. Published as an <strong>IEEE Paper</strong> and indexed in IEEE Xplore.
+                    </p>
+                    <div class="flex gap-2">
+                        <span class="text-[10px] uppercase tracking-wider font-bold px-2 py-1 rounded bg-slate-100 text-slate-500">Publication</span>
+                        <span class="text-[10px] uppercase tracking-wider font-bold px-2 py-1 rounded bg-slate-100 text-slate-500">IEEE</span>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="p-8 rounded-2xl bg-white border border-slate-200 card-hover shadow-sm">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mr-4">
+                            <i class="fa-solid fa-stethoscope"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-800">Cure Analytics & Eduminous</h3>
+                    </div>
+                    <p class="text-slate-600 mb-4 leading-relaxed">
+                        Engineered healthcare and academic platforms using Python, HTML, and SQLite, implementing appointment scheduling and resource management.
+                    </p>
+                    <div class="flex gap-2">
+                        <span class="text-[10px] uppercase tracking-wider font-bold px-2 py-1 rounded bg-slate-100 text-slate-500">Web App</span>
+                        <span class="text-[10px] uppercase tracking-wider font-bold px-2 py-1 rounded bg-slate-100 text-slate-500">Fullstack</span>
+                    </div>
+                </div>
+                <!-- Project 4 -->
+                <div class="p-8 rounded-2xl bg-white border border-slate-200 card-hover shadow-sm">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 rounded-full bg-orange-100 text-orange-600 flex items-center justify-center mr-4">
+                            <i class="fa-solid fa-certificate"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-800">Cloud Certifications</h3>
+                    </div>
+                    <p class="text-slate-600 mb-4 leading-relaxed">
+                        Demonstrated cloud mastery through multiple industry-standard certifications: <strong>Google Associate Cloud Engineer</strong>, <strong>Digital Leader</strong>, and <strong>Azure Fundamentals</strong>.
+                    </p>
+                    <div class="flex gap-2">
+                        <span class="text-[10px] uppercase tracking-wider font-bold px-2 py-1 rounded bg-slate-100 text-slate-500">GCP</span>
+                        <span class="text-[10px] uppercase tracking-wider font-bold px-2 py-1 rounded bg-slate-100 text-slate-500">Azure</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-8 text-slate-800">Let's Connect</h2>
+            <p class="text-slate-600 mb-12 max-w-2xl mx-auto">
+                I'm always open to discussing new opportunities in Data Engineering, AI, and Cloud Architecture.
+            </p>
+            <div class="flex justify-center space-x-6">
+                <a href="mailto:shreevidyasundar14@gmail.com" class="p-4 rounded-full bg-slate-100 text-slate-700 hover:bg-blue-600 hover:text-white transition-all duration-300">
+                    <i class="fa-solid fa-envelope text-2xl"></i>
+                </a>
+                <a href="https://github.com" target="_blank" class="p-4 rounded-full bg-slate-100 text-slate-700 hover:bg-blue-600 hover:text-white transition-all duration-300">
+                    <i class="fa-brands fa-github text-2xl"></i>
+                </a>
+                <a href="tel:+917305104844" class="p-4 rounded-full bg-slate-100 text-slate-700 hover:bg-blue-600 hover:text-white transition-all duration-300">
+                    <i class="fa-solid fa-phone text-2xl"></i>
+                </a>
+            </div>
+            <div class="mt-12 text-slate-400 text-sm">
+                &copy; 2026 Shreevidya M. All rights reserved.
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
